@@ -20,6 +20,10 @@ ul li a {
 ul li a:hover {
   background-color: #e3d8d8;
 }
+body{
+  background-color: aqua;
+  color:black;
+}
 h1{
     text-align: center;
 
@@ -34,12 +38,12 @@ p{
   height: 400px;
   border-radius: 5px;
   object-fit: cover;
-  gap: 10px;
+  margin: 10px;
+  
 }
 #self{
   display: block;
-    margin-right:auto;
-    margin-left: auto;
+  margin: 0 auto;
     width: 200px;
     height: 200px;
 }
