@@ -36,8 +36,10 @@ p{
   object-fit: cover;
   gap: 10px;
 }
-.self{
-   float: center;
+#self{
+  display: block;
+    margin-right:auto;
+    margin-left: auto;
     width: 200px;
     height: 200px;
 }
