@@ -41,13 +41,24 @@ p{
   margin: 10px;
   
 }
-#self{
-  display: block;
-  margin: 0 auto;
-    width: 200px;
-    height: 200px;
-}
+
+
 button{
     padding: 20 px;
     background-color: darkgreen;
+}
+.desription{
+  display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 900px;
+}
+.description-text{
+  text-align: left;
+}
+#self{
+  width: 220px;
+    height: auto;
+    border-radius: 10px;
 }
