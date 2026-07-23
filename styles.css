@@ -1,0 +1,47 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+}
+
+ul li a:hover {
+  background-color: #e3d8d8;
+}
+h1{
+    text-align: center;
+
+}
+p{
+    text-align: left;
+    font-style: normal;
+ }
+.photo{
+  flex: 1 1 calc(33.333% - 10px);
+  max-width: calc(33.333% - 10px);
+  height: 400px;
+  border-radius: 5px;
+  object-fit: cover;
+  gap: 10px;
+}
+.self{
+   float: center;
+    width: 200px;
+    height: 200px;
+}
+button{
+    padding: 20 px;
+    background-color: darkgreen;
+}
