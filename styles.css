@@ -46,6 +46,7 @@ p{
 button{
     padding: 20 px;
     background-color: darkgreen;
+    color:aliceblue;
 }
 .desription{
   display: flex;
